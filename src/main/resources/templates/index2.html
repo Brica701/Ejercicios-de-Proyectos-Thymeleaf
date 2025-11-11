@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="UTF-8">
+  <title>Formulario de saludo</title>
+</head>
+<body>
+<h2>Selecciona tu idioma y escribe tu nombre</h2>
+<form th:action="@{/saludo}" method="post">
+  <label>Nombre:</label>
+  <input type="text" name="nombre" required>
+
+  <br><br>
+
+  <label>Idioma:</label>
+  <select name="idioma">
+    <option value="es">Español</option>
+    <option value="en">Inglés</option>
+    <option value="pt">Portugués</option>
+  </select>
+
+  <br><br>
+
+  <button type="submit">Saludar</button>
+</form>
+</body>
+</html>

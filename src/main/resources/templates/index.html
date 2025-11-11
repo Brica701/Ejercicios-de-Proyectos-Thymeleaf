@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Datos Personales - Lucy Santos</title>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<div class="container">
+    <div class="card">
+        <h1 th:text="${nombre}">Isaac Cruz</h1>
+        <p><strong>Ciudad:</strong> <span th:text="${ciudad}">Los Santos</span></p>
+        <p><strong>Profesión:</strong> <span th:text="${profesion}">Técnica en mecánica automotriz</span></p>
+        <p><strong>Pasión:</strong> <span th:text="${pasion}">Los autos y la ingeniería</span></p>
+    </div>
+</div>
+</body>
+</html>
+
+

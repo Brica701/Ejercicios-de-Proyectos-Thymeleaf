@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="UTF-8">
+  <title>Resultado Conversión</title>
+</head>
+<body>
+<h1>Resultado de la Conversión</h1>
+<p th:text="'$' + ${dolares} + ' equivalen a €' + ${euros}"></p>
+<a th:href="@{/index4}">Volver al conversor</a>
+</body>
+</html>
